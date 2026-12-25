@@ -7,7 +7,7 @@ header { padding:16px 0; }
 header .site { font-size:13px; text-decoration:none; color:var(--sub); }
 .fotonari header { background:linear-gradient(#00a04a, #00873c); color:#fff; }
 .fotonari header .site { color:#fff; opacity:.85; }
-.app { display:flex; align-items:center; justify-content:center; gap:14px; margin:12px 0 16px; color:#fff; text-decoration:none; font-size:26px; font-weight:700; }
+.app { display:flex; align-items:center; justify-content:center; gap:14px; margin:12px 0 16px; color:#fff; text-decoration:none; font-size:clamp(15px, 5vw, 26px); white-space:nowrap; font-weight:700; }
 .app img { border-radius:13px; box-shadow:0 4px 14px rgba(0,0,0,.25); }
 nav { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
 nav a { color:#fff; text-decoration:none; font-size:14px; padding:4px 14px; border:1px solid rgba(255,255,255,.6); border-radius:999px; }

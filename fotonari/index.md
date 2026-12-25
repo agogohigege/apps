@@ -1,5 +1,5 @@
 ---
-title: ふぉとなり
+title: ふぉとなり - 写真の日付変更
 ---
 
 <div class="lead">
