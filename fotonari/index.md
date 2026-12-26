@@ -10,9 +10,9 @@ title: ふぉとなり - 写真の日付変更
 </div>
 
 <div class="shots">
-<a href="../assets/fotonari-1-large.jpg"><img src="../assets/fotonari-1.jpg" alt="直す写真をタップして選ぶ画面"></a>
-<a href="../assets/fotonari-2-large.jpg"><img src="../assets/fotonari-2.jpg" alt="写真を長押しして、となりへ動かす画面"></a>
-<a href="../assets/fotonari-3-large.jpg"><img src="../assets/fotonari-3.jpg" alt="スライダーで日時を細かく調整する画面"></a>
+<a href="../assets/fotonari-1-large.jpg"><img src="../assets/fotonari-1.jpg" alt="保存した日に並んでいた写真が、撮った日の写真のとなりに入る、直す前とあとの画面"></a>
+<a href="../assets/fotonari-2-large.jpg"><img src="../assets/fotonari-2.jpg" alt="写真を選び、同じ頃の写真をタップし、最後に確定する手順"></a>
+<a href="../assets/fotonari-3-large.jpg"><img src="../assets/fotonari-3.jpg" alt="書き出した写真をパソコンに移しても、撮影日時が撮った日のままになる説明"></a>
 </div>
 
 <div class="points">
